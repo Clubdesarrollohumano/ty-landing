@@ -1,0 +1,355 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>T&Y — Astrología vocacional · Cintya</title>
+<meta name="description" content="Estudio astrológico del trabajo de Cintya: eventos, marketing, repostería, audiovisual e inmobiliaria — con su mapa de tiempo 2026–2034.">
+<meta property="og:title" content="T&Y — Astrología vocacional · Cintya">
+<meta property="og:description" content="Estética, palabra y comercio con disciplina: la firma laboral de Cintya y su mapa de tiempo 2026–2034.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;500;600;700&family=Roboto+Flex:ital,opsz,wght@0,8..144,100..1000;1,8..144,100..1000&display=swap" rel="stylesheet">
+<style>
+:root{
+  --plum:#2C0A3E; --plum-light:#4A0E5C; --noir:#0B0A0C;
+  --champagne:#F2D2BE; --rose:#C99480; --bronze:#8A5A41; --copper:#5E3322;
+  --ink:#221b16; --muted:#6f6257; --card:#fffdf9; --bg:#faf6f0;
+  --line:#e2d8c9;
+  --display:"Cinzel",serif; --serif:"Roboto Flex","Roboto",sans-serif; --sans:"Roboto Flex","Roboto",sans-serif;
+}
+*{margin:0;padding:0;box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{background:var(--bg);color:var(--ink);font-family:var(--serif);font-size:18px;line-height:1.75;-webkit-font-smoothing:antialiased}
+a{color:inherit}
+.wrap{max-width:960px;margin:0 auto;padding:0 32px}
+::selection{background:var(--rose);color:#fff}
+
+/* hero */
+.plum-hero{position:relative;color:var(--champagne);overflow:hidden;
+  background:radial-gradient(ellipse 120% 90% at 50% 12%, var(--plum) 0%, #1c0624 52%, var(--noir) 100%);
+  padding:52px 0 96px;text-align:center}
+.plum-hero::before,.plum-hero::after{content:"";position:absolute;border-radius:50%;border:1px solid rgba(242,210,190,.16);pointer-events:none}
+.plum-hero::before{width:640px;height:640px;left:50%;top:-160px;transform:translateX(-50%)}
+.plum-hero::after{width:940px;height:940px;left:50%;top:-90px;transform:translateX(-50%)}
+.brand{font-family:var(--display);font-size:26px;letter-spacing:.34em;font-weight:600;color:var(--champagne);text-shadow:0 1px 18px rgba(242,210,190,.22)}
+.brand .amp{color:var(--rose)}
+.logo-wrap{position:relative;width:min(200px,52vw);margin:22px auto 0;display:block}
+.logo-wrap .hero-logo{width:100%;height:auto;display:block;filter:drop-shadow(0 10px 26px rgba(0,0,0,.5));animation:logoFloat 6.5s ease-in-out infinite}
+.logo-wrap .sheen{position:absolute;inset:0;pointer-events:none;
+  -webkit-mask-image:url("ty-logo-ciruela.png");mask-image:url("ty-logo-ciruela.png");
+  -webkit-mask-size:100% auto;mask-size:100% auto;-webkit-mask-repeat:no-repeat;mask-repeat:no-repeat;
+  -webkit-mask-position:center;mask-position:center;
+  background:linear-gradient(115deg,transparent 32%,rgba(255,255,255,0) 40%,rgba(255,244,230,.85) 49%,rgba(255,255,255,0) 58%,transparent 68%);
+  background-size:250% 100%;background-repeat:no-repeat;background-position:-160% 0;
+  mix-blend-mode:screen;animation:logoSheen 7s ease-in-out 1.2s infinite}
+@keyframes logoFloat{0%,100%{transform:translateY(0)}50%{transform:translateY(-9px)}}
+@keyframes logoSheen{0%{background-position:-170% 0}55%{background-position:170% 0}100%{background-position:170% 0}}
+@media (prefers-reduced-motion:reduce){.logo-wrap .hero-logo,.logo-wrap .sheen{animation:none}.logo-wrap .sheen{background:none}}
+.kicker{margin-top:40px;font-family:var(--sans);font-size:15px;letter-spacing:.34em;text-transform:uppercase;color:var(--rose)}
+.plum-hero h1{font-family:var(--display);font-weight:500;font-size:clamp(42px,8vw,72px);line-height:1.06;margin-top:20px;color:var(--champagne)}
+.plum-hero .sub{margin-top:14px;font-size:17px;color:#d9b79f;letter-spacing:.06em}
+.plum-hero .lead{margin:26px auto 0;max-width:58ch;font-size:20px;color:#e6cbb4;font-style:italic}
+.rule-hero{width:120px;height:2px;margin:30px auto 0;background:linear-gradient(90deg,transparent,var(--rose),transparent)}
+.verdict-hero{margin:34px auto 0;max-width:52ch;font-family:var(--display);font-size:clamp(19px,2.6vw,25px);font-weight:500;color:#fff;line-height:1.5}
+.verdict-hero .res{font-style:italic;color:var(--rose)}
+
+/* secciones */
+main{padding:0 0 30px}
+.section{padding:70px 0;border-bottom:1px solid var(--line)}
+.sec-eyebrow{font-family:var(--sans);font-size:15px;letter-spacing:.3em;text-transform:uppercase;color:var(--rose);font-weight:600;display:flex;align-items:center;gap:16px}
+.sec-eyebrow .roman{font-family:var(--display);font-size:18px;color:var(--bronze);letter-spacing:.1em}
+.sec-eyebrow::after{content:"";flex:1;height:1px;background:var(--line)}
+.section h2{font-family:var(--display);font-weight:500;font-size:clamp(26px,4vw,38px);line-height:1.16;margin-top:20px}
+.section h3{font-family:var(--display);font-weight:500;font-size:21px;margin-top:36px;line-height:1.3}
+.lead-p{margin-top:18px;font-size:19px;color:#4c4036;font-style:italic;max-width:70ch}
+.section p{margin-top:16px;max-width:70ch;color:#332a22}
+.section p strong{font-weight:600;color:var(--ink)}
+.pull{margin:32px 0 4px;padding:6px 0 6px 26px;border-left:2px solid var(--rose);font-style:italic;font-size:clamp(19px,2.4vw,23px);line-height:1.5;color:var(--bronze);max-width:60ch}
+
+/* pilares */
+.pillars{display:grid;grid-template-columns:1fr 1fr;gap:26px;margin-top:30px}
+.pillar{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:26px 26px 22px;box-shadow:0 8px 24px rgba(44,10,62,.06)}
+.pillar h4{font-family:var(--display);font-size:18px;font-weight:600;color:var(--plum)}
+.pillar .tag{display:inline-block;margin-top:8px;font-family:var(--sans);font-size:12px;letter-spacing:.18em;text-transform:uppercase;color:var(--copper);border:1px solid var(--line);border-radius:999px;padding:3px 12px}
+.pillar p{margin-top:12px;font-size:16.5px;color:#453a30}
+
+/* tarjetas de áreas */
+.areas{display:grid;grid-template-columns:1fr 1fr;gap:26px;margin-top:30px}
+.area{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:26px;box-shadow:0 8px 24px rgba(44,10,62,.05);display:flex;flex-direction:column}
+.area.wide{grid-column:1 / -1}
+.area h4{font-family:var(--display);font-size:20px;font-weight:600;color:var(--ink)}
+.badge{display:inline-block;margin-top:10px;font-family:var(--sans);font-size:12.5px;font-weight:600;letter-spacing:.14em;text-transform:uppercase;border-radius:999px;padding:4px 14px}
+.badge.top{background:var(--plum);color:var(--champagne)}
+.badge.high{background:#e9d9c4;color:var(--copper)}
+.badge.mid{background:#efe7db;color:var(--muted)}
+.area p{margin-top:12px;font-size:16.5px;color:#453a30}
+.area .si{margin-top:10px;font-size:16px}
+.area .si b{color:#2f6b3a}
+.area .no{margin-top:8px;font-size:16px}
+.area .no b{color:#8a3a2f}
+
+/* ranking eventos */
+.rank{list-style:none;margin-top:26px;counter-reset:r}
+.rank li{counter-increment:r;display:flex;gap:20px;align-items:flex-start;padding:20px 0;border-bottom:1px dashed var(--line)}
+.rank li:last-child{border-bottom:none}
+.rank .num{flex:0 0 auto;font-family:var(--display);font-size:30px;font-weight:600;color:var(--rose);width:52px;text-align:center}
+.rank .num::after{content:"";display:block;width:34px;height:1px;background:var(--rose);margin:4px auto 0}
+.rank h4{font-family:var(--display);font-size:19px;font-weight:600;color:var(--ink)}
+.rank p{margin-top:6px;font-size:16.5px;color:#453a30}
+.niche{margin-top:30px;background:linear-gradient(120deg,var(--plum),#3d1154);color:var(--champagne);border-radius:14px;padding:30px 32px}
+.niche h4{font-family:var(--display);font-size:21px;font-weight:600}
+.niche p{margin-top:12px;font-size:17px;color:#e6cbb4;max-width:70ch}
+
+/* listas */
+ul.plain{margin-top:20px;max-width:70ch}
+ul.plain li{margin-top:12px;padding-left:26px;position:relative;color:#332a22}
+ul.plain li::before{content:"";position:absolute;left:0;top:12px;width:9px;height:9px;border-radius:50%;background:var(--rose)}
+ul.plain li b{color:var(--ink)}
+
+/* timeline */
+.timeline{margin-top:28px}
+.tl-row{display:grid;grid-template-columns:220px 1fr;gap:26px;padding:22px 0;border-bottom:1px dashed var(--line);align-items:start}
+.tl-row:last-child{border-bottom:none}
+.tl-when{font-family:var(--display);font-size:16.5px;font-weight:600;color:var(--plum);line-height:1.4}
+.tl-when small{display:block;font-family:var(--sans);font-size:13px;font-weight:500;color:var(--muted);letter-spacing:.06em;margin-top:4px}
+.tl-row p{font-size:16.5px;color:#453a30}
+
+/* tabla técnica */
+table.tech{width:100%;margin-top:26px;border-collapse:collapse;background:var(--card);border:1px solid var(--line);border-radius:12px;overflow:hidden;font-size:15.5px}
+table.tech td{padding:12px 16px;border-bottom:1px solid var(--line);vertical-align:top}
+table.tech tr:last-child td{border-bottom:none}
+table.tech td:first-child{font-family:var(--sans);font-weight:600;color:var(--bronze);white-space:nowrap;width:200px}
+.note{margin-top:24px;padding:20px 24px;border-left:3px solid var(--bronze);background:#f3ece2;border-radius:0 10px 10px 0;font-size:15.5px;color:#55483c;max-width:74ch}
+
+footer{padding:44px 0 60px;background:var(--noir);color:#8d7f72;text-align:center;font-size:14.5px}
+footer .f-brand{font-family:var(--display);letter-spacing:.3em;font-size:17px;color:var(--champagne)}
+footer p{margin-top:12px;max-width:60ch;margin-left:auto;margin-right:auto;color:#8d7f72}
+
+@media (max-width:720px){
+  .pillars,.areas,.tl-row{grid-template-columns:1fr}
+  .area.wide{grid-column:auto}
+  .two-col{grid-template-columns:1fr}
+  table.tech td:first-child{white-space:normal}
+}
+</style>
+</head>
+<body>
+
+<header class="plum-hero">
+  <div class="wrap">
+    <div class="brand">T<span class="amp">&amp;</span>Y</div>
+    <div class="logo-wrap"><img class="hero-logo" src="ty-logo-ciruela.png" alt="T&Y"><div class="sheen"></div></div>
+    <div class="kicker">Estudio astrológico · Vocación y trabajo</div>
+    <h1>Cintya</h1>
+    <div class="sub">Cintya Carolina Román Carreño · 18 de julio de 1987 · Buin, Chile</div>
+    <p class="lead">Estética, palabra y comercio con disciplina: la firma laboral de una pionera que, por dentro, construye.</p>
+    <div class="rule-hero"></div>
+    <div class="verdict-hero">Su carril: <span class="res">eventos y marketing para lanzar</span> — inmobiliaria para el largo plazo — y la cocina dulce y la pantalla como extensiones de la misma marca.</div>
+  </div>
+</header>
+
+<main>
+<section class="section">
+  <div class="wrap">
+    <div class="sec-eyebrow"><span class="roman">I</span>La firma vocacional</div>
+    <h2>Cuatro pilares que trabajan juntos</h2>
+    <p class="lead-p">Su carta no apunta a una sola profesión: apunta a una fórmula. La combinación que se repite en todas las áreas donde rinde es la misma: belleza con mensaje, hecha con orden.</p>
+    <div class="pillars">
+      <div class="pillar">
+        <h4>La estética</h4>
+        <span class="tag">Venus · su planeta del alma</span>
+        <p>Su propósito profundo es la armonía, la belleza y el buen gusto. La casa de la profesión está regida por Venus: su trabajo tiene que tener forma bella para tener sentido para ella.</p>
+      </div>
+      <div class="pillar">
+        <h4>La palabra</h4>
+        <span class="tag">Mercurio en su signo</span>
+        <p>Su planeta de comunicación está en casa propia y en yoga de prosperidad con Venus: la palabra es su activo — copy, guion, negociación, presentación.</p>
+      </div>
+      <div class="pillar">
+        <h4>El comercio</h4>
+        <span class="tag">Casa del dinero · la más fuerte</span>
+        <p>Su zona de dinero y de voz es la más respaldada de toda su carta (39 de 39 puntos posibles de respaldo): monetizar la palabra y la belleza es su camino natural.</p>
+      </div>
+      <div class="pillar">
+        <h4>El público</h4>
+        <span class="tag">Nodo en la casa de la comunicación</span>
+        <p>Su nodo de ambición vive en la casa del mensaje, en el signo de la imaginación: medios, audiencias, contenido, masas. No es una trabajadora de puerta cerrada: es de escenario.</p>
+      </div>
+    </div>
+    <p class="pull">«Pionera por fuera, constructora por dentro: su trabajo es lanzar, y sostener lo que lanza.»</p>
+  </div>
+</section>
+
+<section class="section">
+  <div class="wrap">
+    <div class="sec-eyebrow"><span class="roman">II</span>Las cinco áreas</div>
+    <h2>Dónde rinde y en qué versión exacta</h2>
+    <div class="areas">
+      <div class="area">
+        <h4>Cocina / repostería</h4>
+        <span class="badge high">Alta afinidad</span>
+        <p>La repostería es su fórmula literal: lo dulce, lo bello, la precisión de la receta y la venta. Funciona como negocio de marca: cajas, encargos, redes, producto fotogénico.</p>
+        <p class="si"><b>Dónde sí:</b> repostería cuidada y visual, con marca propia.</p>
+        <p class="no"><b>Dónde no:</b> cocina de restaurante a presión — el turno del caos la desgasta.</p>
+      </div>
+      <div class="area">
+        <h4>Creación / organización de eventos</h4>
+        <span class="badge top">Muy alta · su área nº1</span>
+        <p>La casa de la profesión es la de la celebración y lo social: belleza (Venus), logística exacta (Mercurio), ejecución que cumple (Saturno en la casa de redes) y convocatoria (su nodo). Es su cruce perfecto.</p>
+        <p class="si"><b>Dónde sí:</b> eventos con sentido, ceremonias, producción completa.</p>
+        <p class="no"><b>Dónde no:</b> eventos sin estética ni propósito — le sobran clientes así.</p>
+      </div>
+      <div class="area">
+        <h4>Marketing</h4>
+        <span class="badge top">Muy alta · su área de dinero</span>
+        <p>Mensaje que llega lejos: su comunicación está en su signo y su nodo la amplifica; su casa de dinero es la de la voz. El marketing creativo y de contenido monetiza su activo principal.</p>
+        <p class="si"><b>Dónde sí:</b> creativo, de contenido y de marca; digital y masivo.</p>
+        <p class="no"><b>Dónde no:</b> análisis de datos puro — sin palabra ni gente, se apaga.</p>
+      </div>
+      <div class="area">
+        <h4>Comerciales / audiovisual</h4>
+        <span class="badge high">Alta afinidad</span>
+        <p>Imagen, pantalla e imaginación: su nodo en el signo de la imagen y su estrella natal del ritmo y la música la ponen cómoda ante la cámara y dirigiendo mensajes.</p>
+        <p class="si"><b>Dónde sí:</b> presentación, voz de marca, dirección creativa del mensaje.</p>
+        <p class="no"><b>Dónde no:</b> el tecnicismo puro (edición, equipos) — necesita un técnico al lado.</p>
+      </div>
+      <div class="area wide">
+        <h4>Inmobiliaria</h4>
+        <span class="badge high">Alta afinidad · de largo plazo</span>
+        <p>El señor de su casa de propiedades vive en la casa de clientes y socios, y su zona de hogar está doblemente respaldada: la vivienda como negocio de red y confianza está en su carta. Su Saturno del dinero en la casa de ganancias marca ganancias grandes y lentas.</p>
+        <p class="si"><b>Dónde sí:</b> comprar para mantener y arrendar, con socios de confianza — su ventana fuerte arranca en 2030–2032.</p>
+        <p class="no"><b>Dónde no:</b> especulación y flipeo rápido — su zona de pérdidas es la más débil de su carta. Nada de atajos.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="section">
+  <div class="wrap">
+    <div class="sec-eyebrow"><span class="roman">III</span>Dentro de los eventos</div>
+    <h2>El ranking de su plaza</h2>
+    <ol class="rank">
+      <li>
+        <div class="num">1</div>
+        <div>
+          <h4>Retiros espirituales y de sanación — su mejor área</h4>
+          <p>El cruce de cuatro zonas que ningún otro evento toca: la casa de la fe, su nodo en el signo de lo espiritual, la casa de grupos de transformación y la casa de servicio y bienestar. Su ciclo de 18 años que arranca ahora amplifica exactamente este terreno: es su firma de etapa. Y su postura natural es la correcta: sostener el espacio, no pontificar.</p>
+        </div>
+      </li>
+      <li>
+        <div class="num">2</div>
+        <div>
+          <h4>Bodas — su área clásica</h4>
+          <p>La casa de la profesión es la del matrimonio, y su Sol vive en la casa de la pareja: entiende lo que se juega. Belleza, ritual, emoción y presupuesto grande — la boda usa todo su talento. Único cuidado: las novias en crisis la tocan por dentro; la resistencia está, el costo emocional también.</p>
+        </div>
+      </li>
+      <li>
+        <div class="num">3</div>
+        <div>
+          <h4>Cumpleaños — bueno, pero poco para su profundidad</h4>
+          <p>Su estrella del ritmo, su casa de juegos y su alma exploradora la hacen buena en fiestas. Son eventos de margen pequeño y volumen alto: le sirven como relleno y fidelización, no como pilar.</p>
+        </div>
+      </li>
+      <li>
+        <div class="num">4</div>
+        <div>
+          <h4>Despedidas de soltero — su peor encaje</h4>
+          <p>Es el evento del exceso y la transgresión; su carta es de decoro y austeridad: el producto contradice a la productora. Podría organizarlas por logística pura, pero acabaría haciendo «despedidas elegantes» contra el mercado. No es su plaza.</p>
+        </div>
+      </li>
+    </ol>
+    <div class="niche">
+      <h4>El nicho que la resume</h4>
+      <p>Bodas + retiros = <strong>eventos de ceremonia y sentido</strong>: ritos de paso, uniones, sanación. Es donde se juntan su belleza, su ritual y su trascendencia — y es el mercado que su ciclo de 18 años va a impulsar. Los retiros despegan con su ciclo nuevo (2027–2029); las bodas tienen su mejor ventana de alianzas hasta mediados de 2027.</p>
+    </div>
+  </div>
+</section>
+
+<section class="section">
+  <div class="wrap">
+    <div class="sec-eyebrow"><span class="roman">IV</span>Los límites</div>
+    <h2>Donde no le irá bien</h2>
+    <p class="lead-p">La misma carta que la hace buena en lo suyo la hace mala en lo ajeno. Estos son sus puntos de desgaste — tan importantes como sus talentos.</p>
+    <ul class="plain">
+      <li><b>Trabajo sin voz ni iniciativa.</b> Es pionera: el papel de obedecer-callar la apaga en meses.</li>
+      <li><b>Rutina sin variedad ni gente.</b> La monotonía administrativa la desgasta; necesita cambio y trato humano.</li>
+      <li><b>Cocina de servicio a presión.</b> Aguanta la crisis, pero a un costo real: su sitio es la producción cuidada, no el turno del caos.</li>
+      <li><b>Back-office sin decisión ni contacto.</b> Sin personas y sin palabra, pierde su activo principal.</li>
+      <li><b>Especulación financiera.</b> Su ciclo de ambición la tentará con atajos desde finales de 2026; su disciplina de recursos es la que debe decir que no.</li>
+      <li><b>Dispersión 2027–2029.</b> Exploradora + ambición nueva = riesgo de abrir diez frentes a la vez. Su fortaleza está en elegir uno y sostenerlo.</li>
+    </ul>
+  </div>
+</section>
+
+<section class="section">
+  <div class="wrap">
+    <div class="sec-eyebrow"><span class="roman">V</span>El tiempo del trabajo</div>
+    <h2>Mapa 2026–2034</h2>
+    <p class="lead-p">El talento no cambia; cambia la estación. Estas son las ventanas de su carta para cada movida.</p>
+    <div class="timeline">
+      <div class="tl-row">
+        <div class="tl-when">Hoy – 21/12/2026<small>Cierre de ciclo de 7 años</small></div>
+        <p>Cerrar proyectos y cabos sueltos. No es ventana de lanzar: es ventana de terminar bien lo empezado.</p>
+      </div>
+      <div class="tl-row">
+        <div class="tl-when">21/12/2026 – 02/09/2029<small>Ciclo de ambición y medios</small></div>
+        <p><strong>Lanzar.</strong> Su ventana de máxima visibilidad y apetito: marketing, eventos, audiovisual, marca propia. El negocio espiritual es su firma de este ciclo.</p>
+      </div>
+      <div class="tl-row">
+        <div class="tl-when">02/09/2029 – 26/01/2032<small>Ambición + sabiduría</small></div>
+        <p>Consolidar: autoridad de marca, enseñar, expandir inmobiliaria con criterio. La etapa de reputación.</p>
+      </div>
+      <div class="tl-row">
+        <div class="tl-when">26/01/2032 – 02/12/2034<small>Ambición + disciplina</small></div>
+        <p>Institucionalizar: estructura, contratos, inmobiliaria de largo plazo. Lo que construyó se vuelve empresa.</p>
+      </div>
+    </div>
+    <p class="pull">«Tránsito de apoyo: Júpiter en su zona de socios y clientes hasta mediados de 2027 — alianzas que crecen. Saturno entra en su zona de hogar y propiedades desde junio de 2027 — la vivienda se estructura con esfuerzo.»</p>
+  </div>
+</section>
+
+<section class="section">
+  <div class="wrap">
+    <div class="sec-eyebrow"><span class="roman">VI</span>Convergencia</div>
+    <h2>Lo que dice la numerología</h2>
+    <p class="lead-p">Contraste etiquetado: los veredictos de numerología no entran en el análisis astrológico; aquí se comparan después, como convergencia.</p>
+    <ul class="plain">
+      <li><b>Camino 23/5 + Expresión 28/10/1 — pionera exploradora:</b> negocio propio, comunicación, variedad → marketing y eventos. El 5 es el número de las ventas y del cliente final.</li>
+      <li><b>Alma 26/8 y lección del 8 — constructora de recursos:</b> administrar con prudencia → inmobiliaria y dirección de proyectos. El 8 coincide con su casa del dinero fortísima.</li>
+      <li><b>Personalidad 20/2 y Nacimiento 18/9 — empatía y escucha:</b> atención al cliente, hospitalidad, recibir → eventos y retiros.</li>
+      <li><b>Desafío 0 — los principios no se negocian:</b> la misma alerta que su ciclo de ambición: en 2027–2029 la tentación del atajo será real.</li>
+    </ul>
+  </div>
+</section>
+
+<section class="section">
+  <div class="wrap">
+    <div class="sec-eyebrow"><span class="roman">Ficha</span>Técnica</div>
+    <h2>Datos del cálculo</h2>
+    <table class="tech">
+      <tr><td>Nacimiento</td><td>18/07/1987 · 19:45 · Buin, Chile · America/Santiago (eco UT: 23:45 UT)</td></tr>
+      <tr><td>Ascendente</td><td>Capricornio 25.93° · Dhanishta p1</td></tr>
+      <tr><td>Luna</td><td>Aries 15.72° · Bharani p1 · casa 4 (con Júpiter)</td></tr>
+      <tr><td>Planeta del alma</td><td>Venus · Géminis 22.44° · casa 6 (con Mercurio)</td></tr>
+      <tr><td>Yogas</td><td>Raj Yoga (Venus + Mercurio) · Dhana · Gaja Kesari · Neecha Bhanga (Marte) · Vipareeta · Parivartana</td></tr>
+      <tr><td>Respaldo por casa</td><td>Casa 2 (dinero/voz): 39/39 — la más fuerte · Casa 12: 16 — la más débil</td></tr>
+      <tr><td>Etapa actual</td><td>Marte MD hasta 21/12/2026 · Rahu MD 21/12/2026 → 2044</td></tr>
+      <tr><td>Motor</td><td>vedic_pro.py · hash 1d789c8ace9485b4 · sello preflight PASS · corrida 02/12/2026</td></tr>
+    </table>
+    <div class="note">
+      <strong>Nota de método.</strong> La carta describe tendencia y tiempo, no conducta observada: las zonas «dónde no» pesan tanto como los talentos, y una lectura sin sombra sería incompleta. Este estudio no usa historial laboral confirmado; si Cintya contrasta sus experiencias reales contra estas ventanas, el método se calibra. La astrología no dicta el destino: muestra tendencias que una persona puede trabajar.
+    </div>
+  </div>
+</section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <div class="f-brand">T&amp;Y · MATCH BEYOND LOVE</div>
+    <p>Estudio astrológico de vocación elaborado con motor de cálculo propio sobre efemérides NASA JPL y verificación contra Swiss Ephemeris.</p>
+  </div>
+</footer>
+
+</body>
+</html>
